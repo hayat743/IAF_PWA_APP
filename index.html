@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IAF Y Medical Assistant Practice</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="home">
+  <h2>Airforce Y Medical Assistant<br>Question Practice</h2>
+
+  <button onclick="selectMock(1)">Mock Test 1</button>
+  <button onclick="selectMock(2)">Mock Test 2</button>
+  <button onclick="selectMock(3)">Mock Test 3</button>
+ <button onclick="selectMock(4)">Mock Test 4</button>
+ <button onclick="selectMock(5)">Mock Test 5</button>
+ <button onclick="selectMock(6)">Mock Test 6</button>
+ <button onclick="selectMock(7)">Mock Test 7</button>
+ <button onclick="selectMock(8)">Mock Test 8</button>
+ <button onclick="selectMock(9)">Mock Test 9</button>
+ <button onclick="selectMock(10)">Mock Test 10</button>
+</div>
+
+<div id="nameScreen" class="hide">
+  <input type="text" id="username" placeholder="Enter Your Name">
+  <button onclick="startTest()">START</button>
+</div>
+
+<div id="testScreen" class="hide">
+
+  <div class="top-bar">
+    <div>
+      <div id="qCount">Question 1 / 50</div>
+      <div id="timeInfo">Time: 45:00</div>
+    </div>
+    <div id="clock"></div>
+  </div>
+
+  <div id="questionBox"></div>
+  <div id="optionsBox"></div>
+
+  <div class="nav">
+    <button class="nav-btn" onclick="prevQ()">⬅</button>
+    <button class="nav-btn" onclick="nextQ()">➡</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>

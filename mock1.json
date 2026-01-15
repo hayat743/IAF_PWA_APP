@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "section": "English",
+    "hindi": "संज्ञा किसे कहते हैं?",
+    "english": "What is a noun?",
+    "options": ["Action word", "Name of person/place/thing", "Describing word", "Pronoun"],
+    "answer": 1
+  },
+  {
+    "id": 2,
+    "section": "English",
+    "hindi": "He ____ playing cricket.",
+    "english": "He ____ playing cricket.",
+    "options": ["is", "are", "am", "were"],
+    "answer": 0
+  },
+  {
+    "id": 3,
+    "section": "English",
+    "hindi": "सर्वनाम का सही उदाहरण कौन सा है?",
+    "english": "Which is a pronoun?",
+    "options": ["Ram", "Run", "He", "Book"],
+    "answer": 2
+  },
+  {
+    "id": 4,
+    "section": "English",
+    "hindi": "वाक्य में Adjective पहचानिए।",
+    "english": "Identify the adjective: A red flower",
+    "options": ["A", "Red", "Flower", "None"],
+    "answer": 1
+  },
+  {
+    "id": 5,
+    "section": "English",
+    "hindi": "Article का सही प्रयोग चुनिए।",
+    "english": "___ honest man",
+    "options": ["A", "An", "The", "No article"],
+    "answer": 1
+  },
+  {
+    "id": 6,
+    "section": "English",
+    "hindi": "Conjunction कौन सा है?",
+    "english": "Which is a conjunction?",
+    "options": ["And", "Run", "Big", "Quickly"],
+    "answer": 0
+  },
+  {
+    "id": 7,
+    "section": "English",
+    "hindi": "Adverb पहचानिए।",
+    "english": "Identify the adverb: He runs fast",
+    "options": ["He", "Runs", "Fast", "None"],
+    "answer": 2
+  },
+  {
+    "id": 8,
+    "section": "English",
+    "hindi": "Preposition कौन सा है?",
+    "english": "Which is a preposition?",
+    "options": ["On", "Run", "Big", "He"],
+    "answer": 0
+  },
+  {
+    "id": 9,
+    "section": "English",
+    "hindi": "Verb पहचानिए।",
+    "english": "Identify the verb: She writes a letter",
+    "options": ["She", "Writes", "Letter", "A"],
+    "answer": 1
+  },
+  {
+    "id": 10,
+    "section": "English",
+    "hindi": "Present Tense चुनिए।",
+    "english": "Choose present tense sentence",
+    "options": ["He went home", "He goes home", "He will go", "He had gone"],
+    "answer": 1
+  },
+  {
+    "id": 11,
+    "section": "English",
+    "hindi": "If I were rich, I ____ help you.",
+    "english": "Conditional sentence",
+    "options": ["will", "would", "shall", "can"],
+    "answer": 1
+  },
+  {
+    "id": 12,
+    "section": "English",
+    "hindi": "Active voice कौन सा है?",
+    "english": "Identify active voice",
+    "options": ["The ball was kicked", "He kicks the ball", "Ball is kicked", "None"],
+    "answer": 1
+  },
+  {
+    "id": 13,
+    "section": "English",
+    "hindi": "Correct narration चुनिए।",
+    "english": "He said, “I am tired.”",
+    "options": ["He said that he is tired", "He said that he was tired", "He says he was tired", "None"],
+    "answer": 1
+  },
+  {
+    "id": 14,
+    "section": "English",
+    "hindi": "Subject-Verb Agreement चुनिए।",
+    "english": "The boy ____ playing.",
+    "options": ["are", "were", "is", "have"],
+    "answer": 2
+  },
+  {
+    "id": 15,
+    "section": "English",
+    "hindi": "Synonym of Happy?",
+    "english": "Choose synonym of Happy",
+    "options": ["Sad", "Angry", "Joyful", "Bad"],
+    "answer": 2
+  },
+  {
+    "id": 16,
+    "section": "English",
+    "hindi": "Antonym of Big?",
+    "english": "Choose antonym of Big",
+    "options": ["Large", "Huge", "Small", "Tall"],
+    "answer": 2
+  },
+  {
+    "id": 17,
+    "section": "English",
+    "hindi": "Idiom का अर्थ चुनिए: Once in a blue moon",
+    "english": "Meaning of idiom",
+    "options": ["Very often", "Rarely", "Always", "Never"],
+    "answer": 1
+  },
+  {
+    "id": 18,
+    "section": "English",
+    "hindi": "Correct spelling चुनिए।",
+    "english": "Choose correct spelling",
+    "options": ["Enviroment", "Environment", "Environmant", "Enviornment"],
+    "answer": 1
+  },
+  {
+    "id": 19,
+    "section": "English",
+    "hindi": "One word: One who cannot read or write",
+    "english": "One word substitution",
+    "options": ["Scholar", "Illiterate", "Teacher", "Writer"],
+    "answer": 1
+  },
+  {
+    "id": 20,
+    "section": "English",
+    "hindi": "Arrange sentence correctly",
+    "english": "He / school / goes / to",
+    "options": ["He goes to school", "School he goes to", "To goes school he", "None"],
+    "answer": 0
+  },
+{
+    "id": 21,
+    "section": "Reasoning",
+    "hindi": "A = 1, B = 2 तो C = ?",
+    "english": "A=1, B=2 then C=?",
+    "options": ["1", "2", "3", "4"],
+    "answer": 2
+  },
+  {
+    "id": 22,
+    "section": "Reasoning",
+    "hindi": "श्रृंखला पूरी करें: 2, 4, 6, ?",
+    "english": "Complete series",
+    "options": ["7", "8", "9", "10"],
+    "answer": 1
+  },
+  {
+    "id": 23,
+    "section": "Reasoning",
+    "hindi": "Odd one out",
+    "english": "Find odd one out",
+    "options": ["Dog", "Cat", "Cow", "Car"],
+    "answer": 3
+  },
+  {
+    "id": 24,
+    "section": "Reasoning",
+    "hindi": "अगर SOUTH = 5 अक्षर, तो NORTH = ?",
+    "english": "Number of letters",
+    "options": ["4", "5", "6", "7"],
+    "answer": 2
+  },
+  {
+    "id": 25,
+    "section": "Reasoning",
+    "hindi": "2 : 4 :: 3 : ?",
+    "english": "Analogy",
+    "options": ["5", "6", "7", "8"],
+    "answer": 1
+  },
+  {
+    "id": 26,
+    "section": "Reasoning",
+    "hindi": "घड़ी में 3 बजे कोण कितना होगा?",
+    "english": "Angle at 3 o'clock",
+    "options": ["0°", "45°", "90°", "180°"],
+    "answer": 2
+  },
+  {
+    "id": 27,
+    "section": "Reasoning",
+    "hindi": "रक्त संबंध: पिता का पुत्र?",
+    "english": "Blood relation",
+    "options": ["Brother", "Son", "Father", "Uncle"],
+    "answer": 1
+  },
+  {
+    "id": 28,
+    "section": "Reasoning",
+    "hindi": "दिशा: उत्तर के बाद पूर्व?",
+    "english": "Direction",
+    "options": ["Left", "Right", "Back", "None"],
+    "answer": 1
+  },
+  {
+    "id": 29,
+    "section": "Reasoning",
+    "hindi": "1, 4, 9, ?",
+    "english": "Series",
+    "options": ["12", "15", "16", "18"],
+    "answer": 2
+  },
+  {
+    "id": 30,
+    "section": "Reasoning",
+    "hindi": "कैलेंडर: 1 सप्ताह में दिन?",
+    "english": "Days in a week",
+    "options": ["5", "6", "7", "8"],
+    "answer": 2
+  },
+  {
+    "id": 31,
+    "section": "Reasoning",
+    "hindi": "समानता: हाथ : दस्ताना :: पैर : ?",
+    "english": "Analogy",
+    "options": ["जूता", "मोजा", "चप्पल", "कपड़ा"],
+    "answer": 1
+  },
+  {
+    "id": 32,
+    "section": "Reasoning",
+    "hindi": "Missing number: 5, 10, 15, ?",
+    "english": "Missing number",
+    "options": ["18", "20", "25", "30"],
+    "answer": 1
+  },
+  {
+    "id": 33,
+    "section": "Reasoning",
+    "hindi": "Dice में कितने face होते हैं?",
+    "english": "Faces of dice",
+    "options": ["4", "5", "6", "8"],
+    "answer": 2
+  },
+  {
+    "id": 34,
+    "section": "Reasoning",
+    "hindi": "Ranking: सबसे ऊँचा कौन?",
+    "english": "Ranking",
+    "options": ["A", "B", "C", "D"],
+    "answer": 0
+  },
+  {
+    "id": 35,
+    "section": "Reasoning",
+    "hindi": "Syllogism का आधार क्या है?",
+    "english": "Base of syllogism",
+    "options": ["Logic", "Math", "Science", "GK"],
+    "answer": 0
+  },
+{
+    "id": 36,
+    "section": "Maths",
+    "hindi": "2:4 = ?",
+    "english": "Simplify ratio",
+    "options": ["1:2", "2:1", "4:2", "3:2"],
+    "answer": 0
+  },
+  {
+    "id": 37,
+    "section": "Maths",
+    "hindi": "औसत =?",
+    "english": "Average of 2 and 4",
+    "options": ["2", "3", "4", "5"],
+    "answer": 1
+  },
+  {
+    "id": 38,
+    "section": "Maths",
+    "hindi": "LCM of 2,4",
+    "english": "LCM",
+    "options": ["2", "4", "6", "8"],
+    "answer": 1
+  },
+  {
+    "id": 39,
+    "section": "Maths",
+    "hindi": "50% of 100",
+    "english": "Percentage",
+    "options": ["25", "50", "75", "100"],
+    "answer": 1
+  },
+  {
+    "id": 40,
+    "section": "Maths",
+    "hindi": "लाभ =?",
+    "english": "Profit",
+    "options": ["CP < SP", "CP > SP", "Equal", "None"],
+    "answer": 0
+  },
+  {
+    "id": 41,
+    "section": "Maths",
+    "hindi": "Speed unit?",
+    "english": "Unit of speed",
+    "options": ["m", "m/s", "kg", "sec"],
+    "answer": 1
+  },
+  {
+    "id": 42,
+    "section": "Maths",
+    "hindi": "Triangle sides?",
+    "english": "Sides of triangle",
+    "options": ["2", "3", "4", "5"],
+    "answer": 1
+  },
+  {
+    "id": 43,
+    "section": "Maths",
+    "hindi": "Probability range?",
+    "english": "Range of probability",
+    "options": ["0–1", "1–2", "0–2", "None"],
+    "answer": 0
+  },
+{
+    "id": 44,
+    "section": "GK",
+    "hindi": "भारत की राजधानी?",
+    "english": "Capital of India",
+    "options": ["Mumbai", "Delhi", "Kolkata", "Chennai"],
+    "answer": 1
+  },
+  {
+    "id": 45,
+    "section": "GK",
+    "hindi": "भारतीय संविधान लागू हुआ?",
+    "english": "Indian Constitution date",
+    "options": ["1947", "1950", "1952", "1949"],
+    "answer": 1
+  },
+  {
+    "id": 46,
+    "section": "GK",
+    "hindi": "कंप्यूटर का मस्तिष्क?",
+    "english": "Brain of computer",
+    "options": ["Monitor", "CPU", "Keyboard", "Mouse"],
+    "answer": 1
+  },
+  {
+    "id": 47,
+    "section": "GK",
+    "hindi": "भारत का राष्ट्रीय खेल?",
+    "english": "National game",
+    "options": ["Cricket", "Hockey", "Football", "Kabaddi"],
+    "answer": 1
+  },
+  {
+    "id": 48,
+    "section": "GK",
+    "hindi": "मानव शरीर में कितने फेफड़े?",
+    "english": "Lungs in human body",
+    "options": ["1", "2", "3", "4"],
+    "answer": 1
+  },
+  {
+    "id": 49,
+    "section": "GK",
+    "hindi": "Current Affairs किससे जुड़ा?",
+    "english": "Current affairs related to",
+    "options": ["Past", "Future", "Present", "None"],
+    "answer": 2
+  },
+  {
+    "id": 50,
+    "section": "GK",
+    "hindi": "UNO का पूरा नाम?",
+    "english": "Full form of UNO",
+    "options": ["United Nations Organization", "Universal Org", "Union Org", "None"],
+    "answer": 0
+  }
+]

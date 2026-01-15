@@ -1,0 +1,45 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f6f8;
+}
+
+button, input {
+  padding: 10px;
+  margin: 8px;
+}
+
+.option {
+  background: white;
+  border: 1px solid #333;
+  padding: 10px;
+  margin: 6px auto;
+  width: 80%;
+}
+
+.option:hover {
+  background: #dbeafe;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.option {
+  border: 2px solid #ccc;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.option.correct {
+  border: 3px solid green;
+  background: #eaffea;
+}
+
+.option.wrong {
+  border: 3px solid red;
+  background: #ffeaea;
+}
